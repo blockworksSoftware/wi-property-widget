@@ -1,3 +1,7 @@
+⚠️ **[IMPORTANT: Version 1.1.29 reaches end of support on February 11, 2027. See issue #25 for details.](https://github.com/blockworksSoftware/wi-property-widget/issues/25)**
+
+---
+
 This is the new home of the Work Item Property Widget, formerly maintained at https://github.com/blockworks-com/Work-Item-Property-Widget. The extension ID and publisher (`blockworks-com`) are unchanged, so existing installs continue to update.
 
 Based on https://github.com/ALM-Rangers/Work-Item-Details-Widget-Extension, with the ability to show a specific property.
