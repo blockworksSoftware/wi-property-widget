@@ -14,6 +14,7 @@ The widget sends usage telemetry to Blockworks Software's Microsoft Application 
 The widget sends:
 - Which features are used, for example Color, Date Format, Title, or Color Property. The values you enter are never sent.
 - When a widget loads, and any error, with a short error code such as an HTTP status code. Error messages are not sent.
+- The page URL where the widget is viewed (dashboard, board, backlog, or work item form). This URL shows the Azure DevOps service and page type, but does not include work item IDs, property names, or content.
 - A one-way hash (SHA-256) of your Azure DevOps user ID and organization ID. The hashes cannot be reversed to the original IDs. They identify a user or organization consistently, so they are personal data.
 - Approximate location (country, region, and city) derived from the IP address by Application Insights.
 - The time of each event and the widget version.
